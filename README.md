@@ -52,7 +52,8 @@ Outputs
   - Cartography
 
 # Data Source
-GPS collar data used in this project was obtained from:
+GPS collar data used in this project was obtained from
+
 ABoVE: Boutin Alberta Moose
 University of Alberta
 Bohm H, Neilson E, de la Mare C, Boutin S (2014) Wildlife habitat effectiveness and connectivity: moose ecology project summary report 2010-2012: Final report. 41 p.
