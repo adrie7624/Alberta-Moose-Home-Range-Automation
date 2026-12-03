@@ -1,2 +1,53 @@
 # Alberta-Moose-Home-Range-Automation
-Automated ArcGIS Pro workflow for Minimum Convex Polygon (MCP), Kernel Density Estimation (KDE), and home range analysis using GPS collar data.
+This project demonstrates an automated ArcGIS Pro workflow for wildlife home range analysis using GPS collar observations from Alberta Moose. The script automates the creation of Minimum Convex Polygon (MCP) home ranges, area calculations, Kernel Density Estimation (KDE), and summary outputs for multiple individuals.
+
+This repository was developed as part of a wildlife GIS automation portfolio project.
+
+# Objectives
+  - Automate MCP Home Range Generation
+  - Calculate Home Range Area (km2)
+  - Automate Kernel Density Estimation (KDE)
+  - Generate Summary Tables
+  - Reduce Manual Geoprocessing Steps Through Python Scripting
+
+# Workflow
+Input Data
+  - ABoVE Alberta Moose GPS Point Observations
+Automated Processes
+  - Separate GPS Observations By Individual Animal
+  - Generate Minimum Convex Polygon (MCP) Home Ranges
+  - Calculate MCP Area In Square Kilometers
+  - Create Kernel Density Estimation (KDE)
+  - Export Output Layers
+  - Generate Summary Table
+Outputs
+  - MCP Polygons
+  - KDE Rasters
+  - Area Summary Table
+  - Final Cartographic Map
+
+# Example Output
+<img width="2550" height="3300" alt="MooseKDEMap" src="https://github.com/user-attachments/assets/a6a3165a-c8c6-4d1b-9e36-575a6923d6b7" />
+
+# Technologies Used
+  - ArcGIS Pro
+  - ArcPy (Spatial Analyst Extension)
+  - Python
+
+# Script Highlights
+  - Feature Layer Creation
+  - Iterative Processing With Loops
+  - Field Calculations
+  - Raster Analysis
+  - Automated Output Generation
+  - CSV Export
+
+# Skill Demonstrated
+  - Wildlife GIS
+  - Movement Ecology Analysis
+  - Home Range Estimation
+  - Geoprocessing Automation
+  - Python Scripting
+  - ArcPy Development
+  - Cartography
+
