@@ -58,4 +58,11 @@ ABoVE: Boutin Alberta Moose
 University of Alberta
 Bohm H, Neilson E, de la Mare C, Boutin S (2014) Wildlife habitat effectiveness and connectivity: moose ecology project summary report 2010-2012: Final report. 41 p.
 
+# Author
+Adrie Hippard
+
+M.S. Geography & Environmental Sustainability (Geospatial Technologies) 
+
+University of Oklahoma
+
 This dataset was used for educational and portfolio-development purposes only.
