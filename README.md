@@ -26,8 +26,8 @@ Outputs
   - Area Summary Table
   - Final Cartographic Map
 
-# Example Output
-<img width="2550" height="3300" alt="MooseKDEMap" src="https://github.com/user-attachments/assets/a6a3165a-c8c6-4d1b-9e36-575a6923d6b7" />
+# Resulting Map
+<img width="2550" height="3300" alt="Alberta Moose KDE Map" src="https://github.com/user-attachments/assets/65b54fb6-b7f8-4178-a2bd-5e0572667cbc" />
 
 # Technologies Used
   - ArcGIS Pro
